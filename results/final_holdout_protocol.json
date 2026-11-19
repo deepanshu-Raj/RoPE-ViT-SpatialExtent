@@ -1,0 +1,49 @@
+{
+  "dataset": "ImageNetV2 MatchedFrequency",
+  "test_offset": 8000,
+  "test_images": 2000,
+  "sampling_seed": 42,
+  "primary_H1": "Novel staggered_row/staggered_col: content-only versus content+geometry, image-paired difference in MSE",
+  "primary_H2": "Image-paired mean KL: alpha 0 minus alpha 0.25, equal weight across four shapes",
+  "H2_controls": [
+    "alpha 1",
+    "gamma 1 calibrated on dev images 3600-3799"
+  ],
+  "primary_H3": "Layer 9 square: top-1 alpha 0.25 minus alpha 0, paired by image",
+  "H3_secondary": "Layer 11 square: gamma 1 minus alpha 0; layers 6 and 9 plus disconnected are descriptive stress tests",
+  "caveats": [
+    "No test-based retuning",
+    "Oracle content features are diagnostic, not deployable",
+    "Timing excludes standardized production benchmarking"
+  ],
+  "runners": [
+    {
+      "source": "scripts/evaluate_geometry_generalization.py",
+      "source_sha256": "f63f19a56c73dd03add9c65136d9edccc00dc051e66b42cd38e080361e2aa24d",
+      "frozen_script": "scripts/final_geometry_generalization.py",
+      "frozen_sha256": "287178b15e6a01a872e7ace4084bcafb399208f22ff94c385ba601600dbea785",
+      "command": "python scripts/final_geometry_generalization.py --train-offset 3000 --train-images 200 --eval-offset 8000 --eval-images 2000 --batch-size 4 --seed 42"
+    },
+    {
+      "source": "scripts/sweep_variance_shrinkage.py",
+      "source_sha256": "8dd270ba5473ff9ad473be305619397d632496bcfab950940fe40434ef3cad1b",
+      "frozen_script": "scripts/final_variance_correction.py",
+      "frozen_sha256": "5bbed59835f934e1af793d295dd89ec952bdcd3aa377befc82756f3620331c17",
+      "command": "python scripts/final_variance_correction.py --num-images 2000 --offset 8000 --batch-size 4 --seed 42"
+    },
+    {
+      "source": "scripts/compare_size_bias_control.py",
+      "source_sha256": "0e27e55a1695488770094f10410e6e546d199311a4293b0e683667e50c6da1e6",
+      "frozen_script": "scripts/final_size_bias_control.py",
+      "frozen_sha256": "47f56adfea1e24e0d80973751213db8c6fd94f484c711205e00a4e9f90b629a1",
+      "command": "python scripts/final_size_bias_control.py --train-offset 3600 --train-images 200 --eval-offset 8000 --eval-images 2000 --batch-size 4 --seed 42"
+    },
+    {
+      "source": "scripts/evaluate_merged_bias_control.py",
+      "source_sha256": "eedc1cbce61dd459159fc5dc620d0b730c36a434cdb36036395a91a4edb79284",
+      "frozen_script": "scripts/final_merged_classification.py",
+      "frozen_sha256": "12c7e5dec2308eb6b407da2189d7a56ea48156985f1df08c3fb676b8295b5c55",
+      "command": "python scripts/final_merged_classification.py --num-images 2000 --offset 8000 --batch-size 4 --merge-layers 6 9 11 --shapes square disconnected --seed 42"
+    }
+  ]
+}
