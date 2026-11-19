@@ -1,0 +1,27 @@
+{
+  "alpha": 0.25,
+  "gamma_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "selected_gamma": 1.0,
+  "selected_using": {
+    "offset": 3600,
+    "images": 200
+  },
+  "evaluated_on": {
+    "offset": 8000,
+    "images": 2000
+  },
+  "seed": 42,
+  "checkpoint": "3e3038cc0b02816267e151414dc4eafb5937ed0b",
+  "geometry_control": "single scalar bias for every merged region (counts>1)"
+}
