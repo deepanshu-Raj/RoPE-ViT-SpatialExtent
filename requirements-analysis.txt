@@ -1,0 +1,7 @@
+# Local analysis/figure pipeline (python -m analysis.build ...). No torch needed.
+# Versions used to generate the committed outputs (Python 3.11):
+numpy==2.4.4
+pandas==2.2.3
+scipy==1.15.3
+matplotlib==3.10.8
+pytest==8.4.2
