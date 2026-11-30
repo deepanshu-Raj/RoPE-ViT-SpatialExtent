@@ -1,0 +1,21 @@
+# Line-ending policy (added 2026-11-29). It matches how existing files are already
+# stored, so no tracked file changes:
+# - result CSVs were written by Python's csv module with CRLF and must stay byte-exact;
+# - code and docs are LF. Shell/Slurm scripts must be LF or sbatch rejects them.
+*.csv      -text
+*.py       text eol=lf
+*.md       text eol=lf
+*.json     text eol=lf
+*.tex      text eol=lf
+*.sty      text eol=lf
+*.bib      text eol=lf
+*.sh       text eol=lf
+*.sbatch   text eol=lf
+*.ini      text eol=lf
+*.txt      text eol=lf
+*.tsv      text eol=lf
+*.sha256   text eol=lf
+*.pdf      binary
+*.png      binary
+# Append-only run log: concurrent appends from two machines merge cleanly.
+results/runs.jsonl  text eol=lf merge=union
