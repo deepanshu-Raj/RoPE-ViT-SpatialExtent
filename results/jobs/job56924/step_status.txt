@@ -1,0 +1,14 @@
+preflight rc=0
+adaptive_confirm rc=0
+adaptive_dev rc=0
+clip_base rc=0
+budget_base rc=0
+kl_base rc=0
+clip_large rc=0
+budget_large rc=0
+kl_large rc=0
+lat_small_bf16 rc=0
+lat_base_fp32 rc=0
+lat_base_bf16 rc=0
+lat_large_fp32 rc=0
+lat_large_bf16 rc=0
