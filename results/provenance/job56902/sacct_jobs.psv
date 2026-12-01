@@ -1,0 +1,4 @@
+JobID|JobName|Partition|QOS|State|ExitCode|Submit|Eligible|Start|End|Elapsed|NodeList|AllocTRES|WorkDir
+39990|nvidia-smi|l40s|gpu|COMPLETED|0:0|2026-11-14T22:18:58|2026-11-14T22:18:58|2026-11-14T22:18:58|2026-11-14T22:19:00|00:00:02|gpu2|billing=2,cpu=2,gres/gpu:l40s=1,gres/gpu=1,mem=8G,node=1|<repo>
+39991|python|l40s|gpu|COMPLETED|0:0|2026-11-14T22:28:59|2026-11-14T22:28:59|2026-11-14T22:28:59|2026-11-14T22:29:10|00:00:11|gpu2|billing=2,cpu=2,gres/gpu:l40s=1,gres/gpu=1,mem=8G,node=1|<repo>
+42331|bash|h100|h100|CANCELLED by 1848261244|0:0|2026-11-18T20:32:19|2026-11-18T20:32:19|2026-11-18T20:32:19|2026-11-19T01:19:51|04:47:32|gpu1|billing=8,cpu=8,gres/gpu:h100=1,gres/gpu=1,mem=48G,node=1|<repo>

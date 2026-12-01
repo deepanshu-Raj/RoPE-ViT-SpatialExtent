@@ -1,0 +1,10 @@
+preflight rc=0
+provenance rc=0
+test_cost_model rc=0
+test_frozen rc=0
+test_region_moments rc=0
+restore rc=0
+bench_smoke rc=0
+bench rc=0
+bench_freqs_cpu rc=0
+sweep rc=0

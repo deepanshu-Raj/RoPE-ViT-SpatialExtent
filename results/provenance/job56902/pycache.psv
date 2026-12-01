@@ -1,0 +1,7 @@
+pyc|source|embedded_source_mtime_utc|embedded_source_size|current_source_mtime_utc|current_source_size
+scripts/__pycache__/compare_region_shapes.cpython-312.pyc|scripts/compare_region_shapes.py|2026-11-19T03:25:53Z|7324|2026-11-19T03:25:53Z|7324
+scripts/__pycache__/evaluate_merged_inference.cpython-312.pyc|scripts/evaluate_merged_inference.py|2026-11-19T04:43:14Z|14152|2026-11-19T04:43:14Z|14152
+scripts/__pycache__/evaluate_moment_correction.cpython-312.pyc|scripts/evaluate_moment_correction.py|2026-11-19T03:55:57Z|10485|2026-11-19T03:55:57Z|10485
+scripts/__pycache__/measure_attention.cpython-312.pyc|scripts/measure_attention.py|2026-11-19T03:19:03Z|8126|2026-11-19T03:19:03Z|8126
+scripts/__pycache__/measure_softmax_gap.cpython-312.pyc|scripts/measure_softmax_gap.py|2026-11-19T02:58:29Z|5454|2026-11-19T02:58:29Z|5454
+src/ropevit/__pycache__/region_moments.cpython-312.pyc|src/ropevit/region_moments.py|2026-11-19T03:41:33Z|1971|2026-11-19T03:41:33Z|1971

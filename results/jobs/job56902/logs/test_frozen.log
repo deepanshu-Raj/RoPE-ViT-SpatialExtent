@@ -1,0 +1,2 @@
+# step=test_frozen started=2026-12-01T00:14:57Z command=python tests/test_frozen.py
+Frozen protocol test: PASS

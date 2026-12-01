@@ -1,0 +1,4 @@
+# step=test_region_moments started=2026-12-01T00:15:00Z command=python -m tests.test_region_moments
+Mean and variance correctness: PASS
+Moment additivity: PASS
+Region moments: PASS
