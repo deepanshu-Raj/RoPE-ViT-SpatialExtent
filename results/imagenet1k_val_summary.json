@@ -1,0 +1,9 @@
+{
+  "source": "ILSVRC/imagenet-1k",
+  "revision": "49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+  "split": "validation",
+  "classes": 1000,
+  "images": 50000,
+  "complete": true,
+  "manifest_sha256": "7851fba92f90cc778f9a400d2146aa12146cc2d999157611237dd25db0e321ee"
+}

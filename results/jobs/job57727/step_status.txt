@@ -1,0 +1,7 @@
+preflight rc=0
+verify_data rc=0
+baseline_small rc=0
+baseline_base rc=0
+baseline_large rc=0
+confirm rc=0
+kl rc=0

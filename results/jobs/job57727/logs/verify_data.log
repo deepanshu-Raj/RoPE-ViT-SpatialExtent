@@ -1,0 +1,3 @@
+# step=verify_data started=2026-12-03T18:34:49Z command=python scripts/prepare_imagenet1k_val.py
+ImageNet-1k val already complete: {'classes': 1000, 'images': 50000, 'complete': True}
+ImageNet-1k val ready: {'classes': 1000, 'images': 50000, 'complete': True}; manifest sha256 7851fba92f90cc77...; summary -> results/imagenet1k_val_summary.json

@@ -1,0 +1,13 @@
+# step=preflight started=2026-12-03T18:34:26Z command=python scripts/preflight_check.py --device cuda --out results/jobs/job57727/preflight.json
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+  WARN  restore output not yet present: merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv
+  WARN  sweep output not yet present: merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+Preflight: PASS
