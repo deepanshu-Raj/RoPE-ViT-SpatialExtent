@@ -1,0 +1,18 @@
+# step=bench_smoke started=2026-12-01T00:15:24Z command=python scripts/benchmark_latency.py --device cuda --smoke --out-dir results/jobs/job56902/benchmark_smoke
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Gates passed; timing 9 variants x 2 batch sizes
+batch 1: 9/9 configurations ok
+batch 2: 9/9 configurations ok
+Benchmark completed: {'ok': 18}
+Outputs: results/jobs/job56902/benchmark_smoke

@@ -1,0 +1,10 @@
+# step=baseline_small started=2026-12-03T18:34:55Z command=python scripts/followup4_imagenet1k.py --experiment baseline --model small
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Uncompressed top-1: 80.99% (n=50000)
+Saved: results/followup4_baseline_small_imagenet1kval_pos0_n50000_seed42.csv (106 s)
+Follow-up-4 ImageNet-1k: PASS

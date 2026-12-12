@@ -1,0 +1,59 @@
+job=56902 finished=2026-12-01T00:41:56Z
+--- step status
+preflight rc=0
+provenance rc=0
+test_cost_model rc=0
+test_frozen rc=0
+test_region_moments rc=0
+restore rc=0
+bench_smoke rc=0
+bench rc=0
+bench_freqs_cpu rc=0
+sweep rc=0
+--- key lines
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 6}
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 112}
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 18}
+Preflight: PASS
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Reference top-1: 65.50% | wall latency 1.143 ms/image
+Merged-model evaluation: PASS
+restore: wrote results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv (801 lines; manifest byte-identical to HEAD)
+Original merged-model baseline equivalence: PASS
+Reference top-1: 68.90%
+Merged size-bias control: PASS
+Cost model tests: PASS
+Frozen protocol test: PASS
+Mean and variance correctness: PASS
+Moment additivity: PASS
+Region moments: PASS
+--- files to commit (also in GIT_ADD_COMMAND.txt)
+results/jobs/job56902
+results/runs.jsonl
+results/provenance/job56902
+results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv
+results/merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+--- unexpected changes to tracked files (must be empty)

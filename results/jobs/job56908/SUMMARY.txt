@@ -1,0 +1,34 @@
+job=56908 finished=2026-12-01T02:00:44Z
+--- step status
+preflight rc=0
+clip_kl rc=0
+clip_eval rc=0
+budget_eval rc=0
+budget_latency rc=0
+--- key lines
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Reference top-1: 71.11% (n=1800)
+Follow-up merged evaluation: PASS
+Budget latency: completed (78 rows) -> results/jobs/job56908/budget_latency
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Reference top-1: 71.11% (n=1800)
+Follow-up merged evaluation: PASS
+Follow-up clipped KL: PASS
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+Preflight: PASS
+--- files to commit
+results/jobs/job56908
+results/runs.jsonl
+results/followup_clipped_kl_imagenetv2_offset7000_n200_seed42.csv
+results/followup_clip_imagenetv2_offset5200_n1800_layers3-6-9-11_seed42.csv
+results/followup_budget_imagenetv2_offset5200_n1800_layers0-3-6-9-11_seed42.csv
+--- unexpected changes to tracked files (must be empty)
+ M results/runs.jsonl

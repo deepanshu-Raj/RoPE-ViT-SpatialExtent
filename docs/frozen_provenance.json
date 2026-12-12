@@ -1,0 +1,200 @@
+{
+  "ok": true,
+  "hashes": [
+    {
+      "role": "source",
+      "path": "scripts/evaluate_geometry_generalization.py",
+      "expected": "f63f19a56c73dd03add9c65136d9edccc00dc051e66b42cd38e080361e2aa24d",
+      "actual": "f63f19a56c73dd03add9c65136d9edccc00dc051e66b42cd38e080361e2aa24d",
+      "ok": true
+    },
+    {
+      "role": "frozen",
+      "path": "scripts/final_geometry_generalization.py",
+      "expected": "287178b15e6a01a872e7ace4084bcafb399208f22ff94c385ba601600dbea785",
+      "actual": "287178b15e6a01a872e7ace4084bcafb399208f22ff94c385ba601600dbea785",
+      "ok": true
+    },
+    {
+      "role": "source",
+      "path": "scripts/sweep_variance_shrinkage.py",
+      "expected": "8dd270ba5473ff9ad473be305619397d632496bcfab950940fe40434ef3cad1b",
+      "actual": "8dd270ba5473ff9ad473be305619397d632496bcfab950940fe40434ef3cad1b",
+      "ok": true
+    },
+    {
+      "role": "frozen",
+      "path": "scripts/final_variance_correction.py",
+      "expected": "5bbed59835f934e1af793d295dd89ec952bdcd3aa377befc82756f3620331c17",
+      "actual": "5bbed59835f934e1af793d295dd89ec952bdcd3aa377befc82756f3620331c17",
+      "ok": true
+    },
+    {
+      "role": "source",
+      "path": "scripts/compare_size_bias_control.py",
+      "expected": "0e27e55a1695488770094f10410e6e546d199311a4293b0e683667e50c6da1e6",
+      "actual": "0e27e55a1695488770094f10410e6e546d199311a4293b0e683667e50c6da1e6",
+      "ok": true
+    },
+    {
+      "role": "frozen",
+      "path": "scripts/final_size_bias_control.py",
+      "expected": "47f56adfea1e24e0d80973751213db8c6fd94f484c711205e00a4e9f90b629a1",
+      "actual": "47f56adfea1e24e0d80973751213db8c6fd94f484c711205e00a4e9f90b629a1",
+      "ok": true
+    },
+    {
+      "role": "source",
+      "path": "scripts/evaluate_merged_bias_control.py",
+      "expected": "eedc1cbce61dd459159fc5dc620d0b730c36a434cdb36036395a91a4edb79284",
+      "actual": "eedc1cbce61dd459159fc5dc620d0b730c36a434cdb36036395a91a4edb79284",
+      "ok": true
+    },
+    {
+      "role": "frozen",
+      "path": "scripts/final_merged_classification.py",
+      "expected": "12c7e5dec2308eb6b407da2189d7a56ea48156985f1df08c3fb676b8295b5c55",
+      "actual": "12c7e5dec2308eb6b407da2189d7a56ea48156985f1df08c3fb676b8295b5c55",
+      "ok": true
+    }
+  ],
+  "rederivation": [
+    {
+      "source": "scripts/evaluate_geometry_generalization.py",
+      "frozen": "scripts/final_geometry_generalization.py",
+      "edits": 4,
+      "ok": true,
+      "error": null
+    },
+    {
+      "source": "scripts/sweep_variance_shrinkage.py",
+      "frozen": "scripts/final_variance_correction.py",
+      "edits": 4,
+      "ok": true,
+      "error": null
+    },
+    {
+      "source": "scripts/compare_size_bias_control.py",
+      "frozen": "scripts/final_size_bias_control.py",
+      "edits": 6,
+      "ok": true,
+      "error": null
+    },
+    {
+      "source": "scripts/evaluate_merged_bias_control.py",
+      "frozen": "scripts/final_merged_classification.py",
+      "edits": 2,
+      "ok": true,
+      "error": null
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "scripts/compare_region_shapes.py",
+      "imported_by": [
+        "scripts/evaluate_merged_inference.py",
+        "scripts/evaluate_moment_correction.py",
+        "scripts/final_merged_classification.py",
+        "scripts/final_size_bias_control.py",
+        "scripts/final_variance_correction.py"
+      ],
+      "first_commit_time": "2026-11-18T22:02:55-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/evaluate_merged_inference.py",
+      "imported_by": [
+        "scripts/final_merged_classification.py"
+      ],
+      "first_commit_time": "2026-11-18T23:37:15-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": false,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/evaluate_moment_correction.py",
+      "imported_by": [
+        "scripts/final_size_bias_control.py",
+        "scripts/final_variance_correction.py"
+      ],
+      "first_commit_time": "2026-11-18T22:03:34-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/final_geometry_generalization.py",
+      "imported_by": [],
+      "first_commit_time": "2026-11-18T23:20:09-06:00",
+      "in_freeze_commit": true,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/final_merged_classification.py",
+      "imported_by": [],
+      "first_commit_time": "2026-11-18T23:20:09-06:00",
+      "in_freeze_commit": true,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/final_size_bias_control.py",
+      "imported_by": [],
+      "first_commit_time": "2026-11-18T23:20:09-06:00",
+      "in_freeze_commit": true,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/final_variance_correction.py",
+      "imported_by": [],
+      "first_commit_time": "2026-11-18T23:20:09-06:00",
+      "in_freeze_commit": true,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/measure_attention.py",
+      "imported_by": [
+        "scripts/compare_region_shapes.py",
+        "scripts/evaluate_merged_inference.py",
+        "scripts/evaluate_moment_correction.py",
+        "scripts/final_geometry_generalization.py",
+        "scripts/final_merged_classification.py",
+        "scripts/final_size_bias_control.py",
+        "scripts/final_variance_correction.py"
+      ],
+      "first_commit_time": "2026-11-18T22:02:32-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "scripts/measure_softmax_gap.py",
+      "imported_by": [
+        "scripts/measure_attention.py"
+      ],
+      "first_commit_time": "2026-11-18T22:02:11-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": true,
+      "changed_since": false
+    },
+    {
+      "path": "src/ropevit/region_moments.py",
+      "imported_by": [
+        "scripts/evaluate_merged_inference.py",
+        "scripts/evaluate_moment_correction.py",
+        "scripts/final_size_bias_control.py",
+        "scripts/final_variance_correction.py"
+      ],
+      "first_commit_time": "2026-11-18T22:03:06-06:00",
+      "in_freeze_commit": false,
+      "committed_before_freeze": true,
+      "changed_since": false
+    }
+  ],
+  "provenance_note": "Historical dependency verification. Protocol integrity checks do not independently establish execution chronology."
+}

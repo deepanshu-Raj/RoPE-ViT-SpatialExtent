@@ -1,0 +1,19 @@
+# step=kl_base started=2026-12-01T06:34:55Z command=python scripts/followup3_kl.py --model base --offset 7000 --num-images 200
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+processed 40/200
+processed 80/200
+processed 120/200
+processed 160/200
+processed 200/200
+Model base mean KL by shape: a0 a025 a1 clip g1
+square         0.54161 0.53214 0.59892 0.53231 0.52441
+horizontal     0.59271 0.54415 0.62714 0.54878 0.55501
+vertical       0.61836 0.56332 0.62003 0.56278 0.56955
+disconnected   0.79860 0.62219 0.97732 0.61699 0.71793
+Saved: results/followup3_kl_base_imagenetv2_offset7000_n200_seed42.csv
+Follow-up-3 KL: PASS

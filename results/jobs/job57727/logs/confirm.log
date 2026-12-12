@@ -1,0 +1,69 @@
+# step=confirm started=2026-12-03T18:45:05Z command=python scripts/followup4_imagenet1k.py --experiment confirm
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+processed 200 images
+processed 400 images
+processed 600 images
+processed 800 images
+processed 1000 images
+processed 1200 images
+processed 1400 images
+processed 1600 images
+processed 1800 images
+processed 2000 images
+processed 2200 images
+processed 2400 images
+processed 2600 images
+processed 2800 images
+processed 3000 images
+processed 3200 images
+processed 3400 images
+processed 3600 images
+processed 3800 images
+processed 4000 images
+processed 4200 images
+processed 4400 images
+processed 4600 images
+processed 4800 images
+processed 5000 images
+processed 5200 images
+processed 5400 images
+processed 5600 images
+processed 5800 images
+processed 6000 images
+processed 6200 images
+processed 6400 images
+processed 6600 images
+processed 6800 images
+processed 7000 images
+processed 7200 images
+processed 7400 images
+processed 7600 images
+processed 7800 images
+processed 8000 images
+processed 8200 images
+processed 8400 images
+processed 8600 images
+processed 8800 images
+processed 9000 images
+processed 9200 images
+processed 9400 images
+processed 9600 images
+processed 9800 images
+processed 10000 images
+Uncompressed top-1: 80.32%
+L6 adaptive54 first       79.65%
+L6 fixed18    first       79.32%
+L6 random54   first       77.37%
+L9 fixed36    first       78.40%
+L9 square     first       77.40%
+L9 square     fourier     77.41%
+L9 square     size_bias   76.62%
+Saved: results/followup4_confirm_imagenet1kval_pos0_n10000_seed42.csv (321 s)
+Follow-up-4 ImageNet-1k: PASS

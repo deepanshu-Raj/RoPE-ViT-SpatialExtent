@@ -1,0 +1,62 @@
+# step=clip_large started=2026-12-01T06:35:32Z command=python scripts/followup3_eval.py --experiment clip --model large --offset 5200 --num-images 1800
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+processed 100/1800 (35 s)
+processed 200/1800 (69 s)
+processed 300/1800 (104 s)
+processed 400/1800 (138 s)
+processed 500/1800 (173 s)
+processed 600/1800 (207 s)
+processed 700/1800 (242 s)
+processed 800/1800 (277 s)
+processed 900/1800 (312 s)
+processed 1000/1800 (347 s)
+processed 1100/1800 (381 s)
+processed 1200/1800 (416 s)
+processed 1300/1800 (451 s)
+processed 1400/1800 (486 s)
+processed 1500/1800 (520 s)
+processed 1600/1800 (555 s)
+processed 1700/1800 (590 s)
+processed 1800/1800 (625 s)
+Model large; reference top-1: 75.33% (n=1800)
+L 6 disconnected   clip       top-1  31.61%
+L 6 disconnected   first      top-1  40.50%
+L 6 disconnected   fourier    top-1  38.11%
+L 6 disconnected   size_bias  top-1  32.72%
+L 6 square         clip       top-1  45.17%
+L 6 square         first      top-1  55.44%
+L 6 square         fourier    top-1  53.89%
+L 6 square         size_bias  top-1  50.00%
+L12 disconnected   clip       top-1  61.17%
+L12 disconnected   first      top-1  61.78%
+L12 disconnected   fourier    top-1  61.67%
+L12 disconnected   size_bias  top-1  60.67%
+L12 square         clip       top-1  71.22%
+L12 square         first      top-1  71.17%
+L12 square         fourier    top-1  71.17%
+L12 square         size_bias  top-1  70.28%
+L18 disconnected   clip       top-1  72.83%
+L18 disconnected   first      top-1  72.83%
+L18 disconnected   fourier    top-1  72.89%
+L18 disconnected   size_bias  top-1  72.89%
+L18 square         clip       top-1  74.17%
+L18 square         first      top-1  74.11%
+L18 square         fourier    top-1  74.11%
+L18 square         size_bias  top-1  74.33%
+L22 disconnected   clip       top-1  75.17%
+L22 disconnected   first      top-1  75.17%
+L22 disconnected   fourier    top-1  75.17%
+L22 disconnected   size_bias  top-1  75.22%
+L22 square         clip       top-1  75.22%
+L22 square         first      top-1  75.22%
+L22 square         fourier    top-1  75.22%
+L22 square         size_bias  top-1  75.39%
+Saved: results/followup3_clip_large_imagenetv2_offset5200_n1800_seed42.csv
+Follow-up-3 evaluation: PASS
