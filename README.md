@@ -1,4 +1,4 @@
-## When Does Spatial Extent matter in Merged-Token RoPE-ViT?
+## When Does Spatial Extent Matter in Merged-Token RoPE-ViTs?
 
 <p align="center">
   <a href="poster/Poster-RoPE-ViT-SpatialExtent.pdf">
