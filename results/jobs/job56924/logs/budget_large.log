@@ -1,0 +1,55 @@
+# step=budget_large started=2026-12-01T06:46:12Z command=python scripts/followup3_eval.py --experiment budget --model large --offset 5200 --num-images 1800
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+processed 100/1800 (12 s)
+processed 200/1800 (25 s)
+processed 300/1800 (37 s)
+processed 400/1800 (50 s)
+processed 500/1800 (62 s)
+processed 600/1800 (75 s)
+processed 700/1800 (87 s)
+processed 800/1800 (100 s)
+processed 900/1800 (112 s)
+processed 1000/1800 (125 s)
+processed 1100/1800 (137 s)
+processed 1200/1800 (150 s)
+processed 1300/1800 (162 s)
+processed 1400/1800 (174 s)
+processed 1500/1800 (187 s)
+processed 1600/1800 (199 s)
+processed 1700/1800 (212 s)
+processed 1800/1800 (224 s)
+Model large; reference top-1: 75.33% (n=1800)
+L 0 budget18       first      top-1  72.22%
+L 0 budget27       first      top-1  66.17%
+L 0 budget36       first      top-1  59.06%
+L 0 budget49       first      top-1  31.78%
+L 0 budget9        first      top-1  73.50%
+L 6 budget18       first      top-1  73.06%
+L 6 budget27       first      top-1  69.89%
+L 6 budget36       first      top-1  62.33%
+L 6 budget49       first      top-1  39.00%
+L 6 budget9        first      top-1  74.11%
+L12 budget18       first      top-1  74.28%
+L12 budget27       first      top-1  73.17%
+L12 budget36       first      top-1  72.17%
+L12 budget49       first      top-1  69.11%
+L12 budget9        first      top-1  75.39%
+L18 budget18       first      top-1  75.22%
+L18 budget27       first      top-1  75.00%
+L18 budget36       first      top-1  74.33%
+L18 budget49       first      top-1  73.78%
+L18 budget9        first      top-1  75.33%
+L22 budget18       first      top-1  75.56%
+L22 budget27       first      top-1  75.00%
+L22 budget36       first      top-1  75.17%
+L22 budget49       first      top-1  75.17%
+L22 budget9        first      top-1  75.22%
+Saved: results/followup3_budget_large_imagenetv2_offset5200_n1800_seed42.csv
+Follow-up-3 evaluation: PASS

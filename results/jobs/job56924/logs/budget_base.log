@@ -1,0 +1,55 @@
+# step=budget_base started=2026-12-01T06:33:22Z command=python scripts/followup3_eval.py --experiment budget --model base --offset 5200 --num-images 1800
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+processed 100/1800 (4 s)
+processed 200/1800 (8 s)
+processed 300/1800 (12 s)
+processed 400/1800 (17 s)
+processed 500/1800 (21 s)
+processed 600/1800 (25 s)
+processed 700/1800 (29 s)
+processed 800/1800 (33 s)
+processed 900/1800 (37 s)
+processed 1000/1800 (42 s)
+processed 1100/1800 (46 s)
+processed 1200/1800 (50 s)
+processed 1300/1800 (54 s)
+processed 1400/1800 (58 s)
+processed 1500/1800 (62 s)
+processed 1600/1800 (67 s)
+processed 1700/1800 (71 s)
+processed 1800/1800 (75 s)
+Model base; reference top-1: 73.33% (n=1800)
+L 0 budget18       first      top-1  69.11%
+L 0 budget27       first      top-1  63.22%
+L 0 budget36       first      top-1  56.06%
+L 0 budget49       first      top-1  26.56%
+L 0 budget9        first      top-1  71.72%
+L 3 budget18       first      top-1  70.00%
+L 3 budget27       first      top-1  65.78%
+L 3 budget36       first      top-1  58.61%
+L 3 budget49       first      top-1  34.56%
+L 3 budget9        first      top-1  72.00%
+L 6 budget18       first      top-1  72.50%
+L 6 budget27       first      top-1  71.61%
+L 6 budget36       first      top-1  70.28%
+L 6 budget49       first      top-1  66.39%
+L 6 budget9        first      top-1  72.67%
+L 9 budget18       first      top-1  73.56%
+L 9 budget27       first      top-1  72.83%
+L 9 budget36       first      top-1  72.33%
+L 9 budget49       first      top-1  71.67%
+L 9 budget9        first      top-1  73.28%
+L11 budget18       first      top-1  73.11%
+L11 budget27       first      top-1  73.11%
+L11 budget36       first      top-1  73.00%
+L11 budget49       first      top-1  72.94%
+L11 budget9        first      top-1  73.28%
+Saved: results/followup3_budget_base_imagenetv2_offset5200_n1800_seed42.csv
+Follow-up-3 evaluation: PASS

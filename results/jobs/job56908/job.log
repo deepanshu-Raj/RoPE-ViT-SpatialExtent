@@ -1,0 +1,193 @@
+job=56908 dry_run=0 started=2026-12-01T01:44:56Z
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+  WARN  restore output not yet present: merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv
+  WARN  sweep output not yet present: merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+Preflight: PASS
+[log_run] preflight: ok (exit 0, 18.7 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+processed 40/200
+processed 80/200
+processed 120/200
+processed 160/200
+processed 200/200
+Mean KL by shape: a0 a025 a1 clip g1
+square         0.17206 0.16337 0.20504 0.16692 0.13935
+horizontal     0.22172 0.18231 0.24640 0.18957 0.17043
+vertical       0.25133 0.19508 0.24328 0.19536 0.18674
+disconnected   0.41904 0.24439 0.58857 0.24620 0.32343
+Saved: results/followup_clipped_kl_imagenetv2_offset7000_n200_seed42.csv
+Follow-up clipped KL: PASS
+[log_run] clip_kl: ok (exit 0, 24.8 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+processed 100/1800 (5 s)
+processed 200/1800 (11 s)
+processed 300/1800 (16 s)
+processed 400/1800 (21 s)
+processed 500/1800 (27 s)
+processed 600/1800 (32 s)
+processed 700/1800 (37 s)
+processed 800/1800 (43 s)
+processed 900/1800 (48 s)
+processed 1000/1800 (54 s)
+processed 1100/1800 (59 s)
+processed 1200/1800 (64 s)
+processed 1300/1800 (70 s)
+processed 1400/1800 (75 s)
+processed 1500/1800 (81 s)
+processed 1600/1800 (86 s)
+processed 1700/1800 (91 s)
+processed 1800/1800 (97 s)
+Reference top-1: 71.11% (n=1800)
+L 3 disconnected   clip       top-1  20.11%
+L 3 disconnected   first      top-1  27.00%
+L 3 disconnected   fourier    top-1  24.28%
+L 3 disconnected   size_bias  top-1  16.28%
+L 3 square         clip       top-1  25.11%
+L 3 square         first      top-1  35.22%
+L 3 square         fourier    top-1  32.94%
+L 3 square         size_bias  top-1  25.00%
+L 6 disconnected   clip       top-1  51.00%
+L 6 disconnected   first      top-1  52.89%
+L 6 disconnected   fourier    top-1  52.61%
+L 6 disconnected   size_bias  top-1  42.22%
+L 6 square         clip       top-1  62.28%
+L 6 square         first      top-1  62.94%
+L 6 square         fourier    top-1  62.61%
+L 6 square         size_bias  top-1  57.33%
+L 9 disconnected   clip       top-1  63.83%
+L 9 disconnected   first      top-1  64.00%
+L 9 disconnected   fourier    top-1  63.94%
+L 9 disconnected   size_bias  top-1  62.94%
+L 9 square         clip       top-1  67.72%
+L 9 square         first      top-1  67.78%
+L 9 square         fourier    top-1  67.72%
+L 9 square         size_bias  top-1  66.50%
+L11 disconnected   clip       top-1  69.89%
+L11 disconnected   first      top-1  69.89%
+L11 disconnected   fourier    top-1  69.89%
+L11 disconnected   size_bias  top-1  70.22%
+L11 square         clip       top-1  70.50%
+L11 square         first      top-1  70.50%
+L11 square         fourier    top-1  70.50%
+L11 square         size_bias  top-1  70.39%
+Saved: results/followup_clip_imagenetv2_offset5200_n1800_layers3-6-9-11_seed42.csv
+Follow-up merged evaluation: PASS
+[log_run] clip_eval: ok (exit 0, 114.4 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+processed 100/1800 (2 s)
+processed 200/1800 (5 s)
+processed 300/1800 (7 s)
+processed 400/1800 (10 s)
+processed 500/1800 (12 s)
+processed 600/1800 (14 s)
+processed 700/1800 (17 s)
+processed 800/1800 (19 s)
+processed 900/1800 (21 s)
+processed 1000/1800 (24 s)
+processed 1100/1800 (26 s)
+processed 1200/1800 (28 s)
+processed 1300/1800 (31 s)
+processed 1400/1800 (33 s)
+processed 1500/1800 (35 s)
+processed 1600/1800 (38 s)
+processed 1700/1800 (40 s)
+processed 1800/1800 (42 s)
+Reference top-1: 71.11% (n=1800)
+L 0 budget18       first      top-1  63.61%
+L 0 budget27       first      top-1  54.67%
+L 0 budget36       first      top-1  43.11%
+L 0 budget49       first      top-1  12.50%
+L 0 budget9        first      top-1  68.39%
+L 3 budget18       first      top-1  66.17%
+L 3 budget27       first      top-1  59.06%
+L 3 budget36       first      top-1  46.61%
+L 3 budget49       first      top-1  15.28%
+L 3 budget9        first      top-1  69.78%
+L 6 budget18       first      top-1  69.83%
+L 6 budget27       first      top-1  67.28%
+L 6 budget36       first      top-1  65.28%
+L 6 budget49       first      top-1  57.33%
+L 6 budget9        first      top-1  70.61%
+L 9 budget18       first      top-1  70.44%
+L 9 budget27       first      top-1  69.94%
+L 9 budget36       first      top-1  67.72%
+L 9 budget49       first      top-1  65.67%
+L 9 budget9        first      top-1  70.78%
+L11 budget18       first      top-1  71.28%
+L11 budget27       first      top-1  70.72%
+L11 budget36       first      top-1  70.67%
+L11 budget49       first      top-1  69.83%
+L11 budget9        first      top-1  70.78%
+Saved: results/followup_budget_imagenetv2_offset5200_n1800_layers0-3-6-9-11_seed42.csv
+Follow-up merged evaluation: PASS
+[log_run] budget_eval: ok (exit 0, 60.3 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+batch 1: 26/26 configurations ok
+batch 32: 26/26 configurations ok
+batch 128: 26/26 configurations ok
+Budget latency: completed (78 rows) -> results/jobs/job56908/budget_latency
+[log_run] budget_latency: ok (exit 0, 725.7 s)
+job=56908 finished=2026-12-01T02:00:44Z
+--- step status
+preflight rc=0
+clip_kl rc=0
+clip_eval rc=0
+budget_eval rc=0
+budget_latency rc=0
+--- key lines
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Reference top-1: 71.11% (n=1800)
+Follow-up merged evaluation: PASS
+Budget latency: completed (78 rows) -> results/jobs/job56908/budget_latency
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Reference top-1: 71.11% (n=1800)
+Follow-up merged evaluation: PASS
+Follow-up clipped KL: PASS
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+Preflight: PASS
+--- files to commit
+results/jobs/job56908
+results/runs.jsonl
+results/followup_clipped_kl_imagenetv2_offset7000_n200_seed42.csv
+results/followup_clip_imagenetv2_offset5200_n1800_layers3-6-9-11_seed42.csv
+results/followup_budget_imagenetv2_offset5200_n1800_layers0-3-6-9-11_seed42.csv
+--- unexpected changes to tracked files (must be empty)
+ M results/runs.jsonl

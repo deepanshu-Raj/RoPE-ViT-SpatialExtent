@@ -1,0 +1,30 @@
+# step=provenance started=2026-12-01T00:14:55Z command=/bin/bash slurm/collect_provenance.sh results/provenance/job56902
+Protocol and result chronology: see README.txt
+
+final_* files (modify time, this working copy):
+  2026-11-18 23:21:45.168766000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42.csv (53711739 bytes)
+  2026-11-18 23:21:45.391007000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42_manifest.csv (264544 bytes)
+  2026-11-18 23:19:55.460072000 -0600  results/final_holdout_protocol.json (2716 bytes)
+  2026-11-18 23:25:58.476471000 -0600  results/final_merged_classification_imagenetv2_offset8000_n2000_layers6-9-11_shapessquare-disconnected_seed42.csv (1372234 bytes)
+  2026-11-18 23:24:39.396862000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.csv (2116961 bytes)
+  2026-11-18 23:24:39.485580000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.json (441 bytes)
+  2026-11-18 23:24:39.481385000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42_manifest.csv (142748 bytes)
+  2026-11-18 23:23:06.078347000 -0600  results/final_variance_correction_imagenetv2_offset8000_n2000_seed42.csv (95230450 bytes)
+  2026-11-18 23:21:45.168766000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42.csv (53711739 bytes)
+  2026-11-18 23:21:45.391007000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42_manifest.csv (264544 bytes)
+  2026-11-18 23:25:58.476471000 -0600  results/final_merged_classification_imagenetv2_offset8000_n2000_layers6-9-11_shapessquare-disconnected_seed42.csv (1372234 bytes)
+  2026-11-18 23:24:39.396862000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.csv (2116961 bytes)
+  2026-11-18 23:24:39.481385000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42_manifest.csv (142748 bytes)
+  2026-11-18 23:23:06.078347000 -0600  results/final_variance_correction_imagenetv2_offset8000_n2000_seed42.csv (95230450 bytes)
+  2026-11-18 23:19:55.446218000 -0600  scripts/final_geometry_generalization.py (14121 bytes)
+  2026-11-18 23:19:55.456387000 -0600  scripts/final_merged_classification.py (9428 bytes)
+  2026-11-18 23:19:55.453389000 -0600  scripts/final_size_bias_control.py (11939 bytes)
+  2026-11-18 23:19:55.449868000 -0600  scripts/final_variance_correction.py (8884 bytes)
+  2026-11-18 23:19:43.348092000 -0600  scripts/freeze_final_holdout.py (7566 bytes)
+
+Slurm jobs in this repository (3):
+  JobID | JobName | Partition | QOS | State | ExitCode | Submit | Eligible | Start | End | Elapsed
+  39990 | nvidia-smi | l40s | gpu | COMPLETED | 0:0 | 2026-11-14T22:18:58 | 2026-11-14T22:18:58 | 2026-11-14T22:18:58 | 2026-11-14T22:19:00 | 00:00:02
+  39991 | python | l40s | gpu | COMPLETED | 0:0 | 2026-11-14T22:28:59 | 2026-11-14T22:28:59 | 2026-11-14T22:28:59 | 2026-11-14T22:29:10 | 00:00:11
+  42331 | bash | h100 | h100 | CANCELLED by 1848261244 | 0:0 | 2026-11-18T20:32:19 | 2026-11-18T20:32:19 | 2026-11-18T20:32:19 | 2026-11-19T01:19:51 | 04:47:32
+Provenance written to results/provenance/job56902

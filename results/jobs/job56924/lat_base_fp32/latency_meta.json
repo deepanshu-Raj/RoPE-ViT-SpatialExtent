@@ -1,0 +1,75 @@
+{
+  "started_utc": "2026-12-01T06:58:37Z",
+  "model": "base",
+  "amp": "fp32",
+  "environment": {
+    "python": "3.12.12",
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "cudnn": 92400,
+    "numpy": "2.5.4",
+    "timm": "1.0.22",
+    "gpu_name": "NVIDIA L40S",
+    "gpu_capability": "8.9",
+    "gpu_total_memory_mib": 45458,
+    "nvidia_driver": "580.65.06",
+    "slurm": {
+      "SLURM_JOB_ID": "56924",
+      "SLURM_JOB_PARTITION": "l40s",
+      "SLURM_JOB_NODELIST": "gpu2"
+    }
+  },
+  "provenance": {
+    "git_commit": null,
+    "git_dirty_tracked_files": [
+      "esults/runs.jsonl"
+    ],
+    "upstream_commit": "48d8df50250056a837672609bf764d80fb545869",
+    "upstream_dirty": false,
+    "script_sha256": "6c63c023693ff9449387ba784ade43d0cc6051e051ddf80ef2f5a9b8966a01cc"
+  },
+  "precision_flags": {
+    "float32_matmul_precision": "highest",
+    "cuda.matmul.allow_tf32": false,
+    "cuda.matmul.fp32_precision": "none",
+    "cudnn.allow_tf32": true,
+    "cudnn.benchmark": false,
+    "cudnn.deterministic": false,
+    "opt_einsum.is_available": false,
+    "opt_einsum.enabled": false,
+    "opt_einsum.strategy": null,
+    "cuda.preferred_blas_library": "_BlasBackend.Cublas",
+    "torch.num_threads": 4
+  },
+  "budgets": [
+    9,
+    18,
+    27,
+    36,
+    49
+  ],
+  "layers": [
+    0,
+    3,
+    6,
+    9,
+    11
+  ],
+  "gates": {
+    "baseline_max_abs_logit_diff_vs_fp32": 0.0
+  },
+  "timing_protocol": {
+    "batch_sizes": [
+      1,
+      32,
+      128
+    ],
+    "warmup": 20,
+    "iters": 100,
+    "rounds": 3,
+    "seed": 0
+  },
+  "finished_utc": "2026-12-01T07:33:44Z",
+  "status": "completed"
+}

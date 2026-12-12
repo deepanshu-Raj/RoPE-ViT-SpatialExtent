@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "description": "Merged-token RoPE-ViT-S latency benchmark; synthetic inputs; post-freeze systems measurement",
+  "argv": [
+    "--device",
+    "cuda",
+    "--variants",
+    "baseline",
+    "harness",
+    "first",
+    "--first-layers",
+    "9",
+    "--batch-sizes",
+    "1",
+    "32",
+    "--keep-freqs-on-cpu",
+    "--out-dir",
+    "results/jobs/job56902/benchmark_freqs_cpu"
+  ],
+  "started_utc": "2026-12-01T00:39:06Z",
+  "status": "completed",
+  "timing_protocol": {
+    "batch_sizes": [
+      1,
+      32
+    ],
+    "warmup_per_round": 20,
+    "timed_iters_per_round": 100,
+    "rounds": 3,
+    "burn_in_s": 10.0,
+    "seed": 0,
+    "sample": "synchronized wall-clock time of one forward call on one batch",
+    "order": "seeded random interleaving of variants within each round"
+  },
+  "environment": {
+    "python": "3.12.12",
+    "platform": "Linux-5.14.0-570.12.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "cudnn": 92400,
+    "numpy": "2.5.4",
+    "timm": "1.0.22",
+    "gpu_name": "NVIDIA L40S",
+    "gpu_capability": "8.9",
+    "gpu_total_memory_mib": 45458,
+    "nvidia_driver": "580.65.06",
+    "slurm": {
+      "SLURM_JOB_ID": "56902",
+      "SLURM_JOB_PARTITION": "l40s",
+      "SLURM_JOB_NODELIST": "gpu2"
+    }
+  },
+  "provenance": {
+    "git_commit": null,
+    "git_dirty_tracked_files": [],
+    "upstream_commit": "48d8df50250056a837672609bf764d80fb545869",
+    "upstream_dirty": false,
+    "script_sha256": "6c63c023693ff9449387ba784ade43d0cc6051e051ddf80ef2f5a9b8966a01cc"
+  },
+  "model": {
+    "id": "naver-ai/rope_axial_deit_small_patch16_LS",
+    "revision": "3e3038cc0b02816267e151414dc4eafb5937ed0b",
+    "random_weights": false,
+    "checkpoint_sha256": "baf490724098cbb1831cf9df7bb43dc0e49af03bd30226fb77a8b5e253987016"
+  },
+  "precision_flags": {
+    "float32_matmul_precision": "highest",
+    "cuda.matmul.allow_tf32": false,
+    "cuda.matmul.fp32_precision": "none",
+    "cudnn.allow_tf32": true,
+    "cudnn.benchmark": false,
+    "cudnn.deterministic": false,
+    "opt_einsum.is_available": false,
+    "opt_einsum.enabled": false,
+    "opt_einsum.strategy": null,
+    "cuda.preferred_blas_library": "_BlasBackend.Cublas",
+    "torch.num_threads": 4
+  },
+  "config_build_s": {
+    "square": 0.0524650220759213,
+    "disconnected": 0.006721851881593466,
+    "singleton": 0.013642613310366869
+  },
+  "variants": [
+    {
+      "variant": "baseline",
+      "family": "baseline",
+      "method": "baseline",
+      "merge_layer": 12,
+      "shape": "none",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "tokens_after_merge": 197,
+      "merged_blocks": 0,
+      "nominal_gmacs_per_image": 4.540695552,
+      "nominal_ratio_vs_baseline": 1.0
+    },
+    {
+      "variant": "harness_L12",
+      "family": "harness",
+      "method": "harness",
+      "merge_layer": 12,
+      "shape": "square",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "tokens_after_merge": 197,
+      "merged_blocks": 0,
+      "nominal_gmacs_per_image": 4.540695552,
+      "nominal_ratio_vs_baseline": 1.0
+    },
+    {
+      "variant": "first_L9",
+      "family": "first",
+      "method": "first",
+      "merge_layer": 9,
+      "shape": "square",
+      "alpha": 0.0,
+      "gamma": 0.0,
+      "tokens_after_merge": 89,
+      "merged_blocks": 3,
+      "nominal_gmacs_per_image": 3.896220672,
+      "nominal_ratio_vs_baseline": 0.8580669255140584
+    }
+  ],
+  "gates": {
+    "no_hooks": true,
+    "cost_model_matches_per_block_macs": true,
+    "freqs": {
+      "type": "Tensor",
+      "dtype": "torch.complex64",
+      "shape": [
+        196,
+        32
+      ],
+      "initial_device": "cpu",
+      "is_buffer": false,
+      "moved_to_device_once": false,
+      "bitwise_equal_after_move": true,
+      "max_abs_diff_after_move": 0.0,
+      "move_ok": true,
+      "final_device": "cpu"
+    },
+    "singleton_identity": true,
+    "harness_vs_baseline_max_abs": 0.0,
+    "bias_control_first_max_abs": 0.0,
+    "bias_control_fourier_max_abs": 0.0,
+    "tokens": {
+      "square": 89,
+      "disconnected": 89,
+      "singleton": 197
+    },
+    "finite_outputs": true
+  },
+  "finished_utc": "2026-12-01T00:39:40Z",
+  "status_counts": {
+    "ok": 6
+  }
+}

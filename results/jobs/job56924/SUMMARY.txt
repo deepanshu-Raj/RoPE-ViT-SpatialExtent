@@ -1,0 +1,71 @@
+job=56924 finished=2026-12-01T10:27:45Z
+--- step status
+preflight rc=0
+adaptive_confirm rc=0
+adaptive_dev rc=0
+clip_base rc=0
+budget_base rc=0
+kl_base rc=0
+clip_large rc=0
+budget_large rc=0
+kl_large rc=0
+lat_small_bf16 rc=0
+lat_base_fp32 rc=0
+lat_base_bf16 rc=0
+lat_large_fp32 rc=0
+lat_large_bf16 rc=0
+--- key lines
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model small; reference top-1: 68.50% (n=800)
+Follow-up-3 evaluation: PASS
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model small; reference top-1: 71.11% (n=1800)
+Follow-up-3 evaluation: PASS
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model base; reference top-1: 73.33% (n=1800)
+Follow-up-3 evaluation: PASS
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model large; reference top-1: 75.33% (n=1800)
+Follow-up-3 evaluation: PASS
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model base; reference top-1: 73.33% (n=1800)
+Follow-up-3 evaluation: PASS
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+Model large; reference top-1: 75.33% (n=1800)
+Follow-up-3 evaluation: PASS
+Follow-up-3 KL: PASS
+Follow-up-3 KL: PASS
+Latency base/bf16: completed (78 rows)
+Latency base/fp32: completed (78 rows)
+Latency large/bf16: completed (78 rows)
+Latency large/fp32: completed (78 rows)
+Latency small/bf16: completed (78 rows)
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+Preflight: PASS
+--- files to commit
+results/jobs/job56924
+results/runs.jsonl
+results/followup3_adaptive_small_imagenetv2_offset7200_n800_seed42.csv
+results/followup3_adaptive_small_imagenetv2_offset5200_n1800_seed42.csv
+results/followup3_clip_base_imagenetv2_offset5200_n1800_seed42.csv
+results/followup3_budget_base_imagenetv2_offset5200_n1800_seed42.csv
+results/followup3_kl_base_imagenetv2_offset7000_n200_seed42.csv
+results/followup3_clip_large_imagenetv2_offset5200_n1800_seed42.csv
+results/followup3_budget_large_imagenetv2_offset5200_n1800_seed42.csv
+results/followup3_kl_large_imagenetv2_offset7000_n200_seed42.csv
+--- unexpected changes to tracked files (must be empty)
+ M results/runs.jsonl

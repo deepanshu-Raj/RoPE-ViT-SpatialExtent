@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this work if you use its research artifacts."
+title: "When Does Spatial Extent Matter in Merged-Token Vision Transformers?"
+type: software
+authors:
+  - family-names: Raj
+    given-names: Deepanshu
+  - family-names: Tipireddy
+    given-names: Shiva

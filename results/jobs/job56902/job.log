@@ -1,0 +1,317 @@
+job=56902 dry_run=0 started=2026-12-01T00:14:22Z
+  PASS  tracked files unmodified: clean
+  PASS  frozen protocol intact: Frozen protocol check: PASS (8/8 hashes, 4/4 re-derivations)
+  PASS  upstream rope-vit at pinned commit and clean: HEAD=48d8df50250056a837672609bf764d80fb545869; expected 48d8df502500
+  PASS  checkpoint revision present with expected SHA-256: .cache/huggingface/hub/models--naver-ai--rope_axial_deit_small_patch16_LS/snapshots/3e3038cc0b02816267e151414dc4eafb5937ed0b/pytorch_model.bin sha256=baf490724098cbb1...
+  PASS  CUDA available: NVIDIA L40S
+  PASS  torch version 2.14.1: 2.14.1
+  PASS  timm version 1.0.22: 1.0.22
+  PASS  ImageNetV2 present (needed for restore and sweep): 1000 class folders
+  PASS  pre-registration PREREG-2026-11-30 recorded: PREDICTIONS.md
+  PASS  restore output not yet present: merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv
+  PASS  sweep output not yet present: merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+Preflight: PASS
+[log_run] preflight: ok (exit 0, 18.1 s)
+Protocol and result chronology: see README.txt
+
+final_* files (modify time, this working copy):
+  2026-11-18 23:21:45.168766000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42.csv (53711739 bytes)
+  2026-11-18 23:21:45.391007000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42_manifest.csv (264544 bytes)
+  2026-11-18 23:19:55.460072000 -0600  results/final_holdout_protocol.json (2716 bytes)
+  2026-11-18 23:25:58.476471000 -0600  results/final_merged_classification_imagenetv2_offset8000_n2000_layers6-9-11_shapessquare-disconnected_seed42.csv (1372234 bytes)
+  2026-11-18 23:24:39.396862000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.csv (2116961 bytes)
+  2026-11-18 23:24:39.485580000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.json (441 bytes)
+  2026-11-18 23:24:39.481385000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42_manifest.csv (142748 bytes)
+  2026-11-18 23:23:06.078347000 -0600  results/final_variance_correction_imagenetv2_offset8000_n2000_seed42.csv (95230450 bytes)
+  2026-11-18 23:21:45.168766000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42.csv (53711739 bytes)
+  2026-11-18 23:21:45.391007000 -0600  results/final_geometry_generalization_imagenetv2_train3000_n200_eval8000_n2000_seed42_manifest.csv (264544 bytes)
+  2026-11-18 23:25:58.476471000 -0600  results/final_merged_classification_imagenetv2_offset8000_n2000_layers6-9-11_shapessquare-disconnected_seed42.csv (1372234 bytes)
+  2026-11-18 23:24:39.396862000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42.csv (2116961 bytes)
+  2026-11-18 23:24:39.481385000 -0600  results/final_size_bias_control_imagenetv2_train3600_n200_eval8000_n2000_seed42_manifest.csv (142748 bytes)
+  2026-11-18 23:23:06.078347000 -0600  results/final_variance_correction_imagenetv2_offset8000_n2000_seed42.csv (95230450 bytes)
+  2026-11-18 23:19:55.446218000 -0600  scripts/final_geometry_generalization.py (14121 bytes)
+  2026-11-18 23:19:55.456387000 -0600  scripts/final_merged_classification.py (9428 bytes)
+  2026-11-18 23:19:55.453389000 -0600  scripts/final_size_bias_control.py (11939 bytes)
+  2026-11-18 23:19:55.449868000 -0600  scripts/final_variance_correction.py (8884 bytes)
+  2026-11-18 23:19:43.348092000 -0600  scripts/freeze_final_holdout.py (7566 bytes)
+
+Slurm jobs in this repository (3):
+  JobID | JobName | Partition | QOS | State | ExitCode | Submit | Eligible | Start | End | Elapsed
+  39990 | nvidia-smi | l40s | gpu | COMPLETED | 0:0 | 2026-11-14T22:18:58 | 2026-11-14T22:18:58 | 2026-11-14T22:18:58 | 2026-11-14T22:19:00 | 00:00:02
+  39991 | python | l40s | gpu | COMPLETED | 0:0 | 2026-11-14T22:28:59 | 2026-11-14T22:28:59 | 2026-11-14T22:28:59 | 2026-11-14T22:29:10 | 00:00:11
+  42331 | bash | h100 | h100 | CANCELLED by 1848261244 | 0:0 | 2026-11-18T20:32:19 | 2026-11-18T20:32:19 | 2026-11-18T20:32:19 | 2026-11-19T01:19:51 | 04:47:32
+Provenance written to results/provenance/job56902
+[log_run] provenance: ok (exit 0, 1.4 s)
+Cost model tests: PASS
+[log_run] test_cost_model: ok (exit 0, 0.2 s)
+Frozen protocol test: PASS
+[log_run] test_frozen: ok (exit 0, 2.6 s)
+Mean and variance correctness: PASS
+Moment additivity: PASS
+Region moments: PASS
+[log_run] test_region_moments: ok (exit 0, 6.4 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Processed 20/200
+Processed 40/200
+Processed 60/200
+Processed 80/200
+Processed 100/200
+Processed 120/200
+Processed 140/200
+Processed 160/200
+Processed 180/200
+Processed 200/200
+
+Reference top-1: 65.50% | wall latency 1.143 ms/image
+Layer  Shape         Alpha   Top-1     vs ref (pp) [95% CI]   vs alpha=0 (pp) [95% CI]   ms/img
+    6  square         0.00    58.00%   -7.50 [-13.00,-2.00]        +0.00 [+0.00,+0.00]     0.991
+    6  square         0.25    58.00%   -7.50 [-13.00,-2.00]        +0.00 [+0.00,+0.00]     2.803
+    9  square         0.00    60.00%   -5.50 [-10.00,-1.50]        +0.00 [+0.00,+0.00]     1.003
+    9  square         0.25    60.00%   -5.50 [-10.00,-1.50]        +0.00 [+0.00,+0.00]     1.890
+Layer 6: tokens 197->89; transformer-block nominal MAC reduction 28.4% (excludes moment-correction cost, patch embedding, and other overhead)
+Layer 9: tokens 197->89; transformer-block nominal MAC reduction 14.2% (excludes moment-correction cost, patch embedding, and other overhead)
+
+Saved: <REPO_ROOT>/results/merged_inference_imagenetv2_offset2800_n200_seed42.csv
+Manifest: <REPO_ROOT>/results/merged_inference_imagenetv2_offset2800_n200_seed42_manifest.csv
+NOTE: timings include Python/kernel overhead and are NOT optimized deployment benchmarks.
+Merged-model evaluation: PASS
+restore: wrote results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv (801 lines; manifest byte-identical to HEAD)
+[log_run] restore: ok (exit 0, 17.4 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Gates passed; timing 9 variants x 2 batch sizes
+batch 1: 9/9 configurations ok
+batch 2: 9/9 configurations ok
+Benchmark completed: {'ok': 18}
+Outputs: results/jobs/job56902/benchmark_smoke
+[log_run] bench_smoke: ok (exit 0, 14.7 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Gates passed; timing 28 variants x 4 batch sizes
+batch 1: 28/28 configurations ok
+batch 8: 28/28 configurations ok
+batch 32: 28/28 configurations ok
+batch 128: 28/28 configurations ok
+Benchmark completed: {'ok': 112}
+Outputs: results/jobs/job56902/benchmark
+[log_run] bench: ok (exit 0, 1397.4 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Gates passed; timing 3 variants x 2 batch sizes
+batch 1: 3/3 configurations ok
+batch 32: 3/3 configurations ok
+Benchmark completed: {'ok': 6}
+Outputs: results/jobs/job56902/benchmark_freqs_cpu
+[log_run] bench_freqs_cpu: ok (exit 0, 44.2 s)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Original merged-model baseline equivalence: PASS
+Processed 40/1000
+Processed 80/1000
+Processed 120/1000
+Processed 160/1000
+Processed 200/1000
+Processed 240/1000
+Processed 280/1000
+Processed 320/1000
+Processed 360/1000
+Processed 400/1000
+Processed 440/1000
+Processed 480/1000
+Processed 520/1000
+Processed 560/1000
+Processed 600/1000
+Processed 640/1000
+Processed 680/1000
+Processed 720/1000
+Processed 760/1000
+Processed 800/1000
+Processed 840/1000
+Processed 880/1000
+Processed 920/1000
+Processed 960/1000
+Processed 1000/1000
+
+Reference top-1: 68.90%
+Layer  Shape         Method       Top-1   vs first [95% CI]    vs reference [95% CI]
+    0  square        first        31.90%   +0.00 [+0.00,+0.00]   -37.00 [-40.20,-33.70]
+    0  square        size_bias    20.90%  -11.00 [-13.10,-8.90]   -48.00 [-51.30,-44.90]
+    0  square        fourier      29.80%   -2.10 [-3.50,-0.70]   -39.10 [-42.20,-35.80]
+    0  disconnected  first        28.60%   +0.00 [+0.00,+0.00]   -40.30 [-43.40,-36.90]
+    0  disconnected  size_bias    18.60%  -10.00 [-12.10,-7.80]   -50.30 [-53.60,-47.10]
+    0  disconnected  fourier      26.10%   -2.50 [-4.20,-0.80]   -42.80 [-46.00,-39.50]
+    1  square        first        34.00%   +0.00 [+0.00,+0.00]   -34.90 [-38.20,-31.80]
+    1  square        size_bias    21.70%  -12.30 [-14.50,-10.00]   -47.20 [-50.50,-44.00]
+    1  square        fourier      31.20%   -2.80 [-4.30,-1.30]   -37.70 [-40.90,-34.40]
+    1  disconnected  first        26.80%   +0.00 [+0.00,+0.00]   -42.10 [-45.20,-38.90]
+    1  disconnected  size_bias    16.20%  -10.60 [-12.80,-8.40]   -52.70 [-56.00,-49.60]
+    1  disconnected  fourier      25.40%   -1.40 [-3.10,+0.30]   -43.50 [-46.80,-40.30]
+    2  square        first        35.20%   +0.00 [+0.00,+0.00]   -33.70 [-36.80,-30.60]
+    2  square        size_bias    22.60%  -12.60 [-14.90,-10.30]   -46.30 [-49.50,-43.00]
+    2  square        fourier      31.00%   -4.20 [-5.80,-2.60]   -37.90 [-41.20,-34.60]
+    2  disconnected  first        26.60%   +0.00 [+0.00,+0.00]   -42.30 [-45.70,-39.00]
+    2  disconnected  size_bias    16.50%  -10.10 [-12.30,-7.90]   -52.40 [-55.60,-49.20]
+    2  disconnected  fourier      24.90%   -1.70 [-3.40,+0.00]   -44.00 [-47.30,-40.70]
+    3  square        first        34.10%   +0.00 [+0.00,+0.00]   -34.80 [-37.90,-31.60]
+    3  square        size_bias    23.20%  -10.90 [-13.10,-8.90]   -45.70 [-48.90,-42.50]
+    3  square        fourier      32.30%   -1.80 [-3.00,-0.70]   -36.60 [-39.70,-33.40]
+    3  disconnected  first        25.30%   +0.00 [+0.00,+0.00]   -43.60 [-46.80,-40.30]
+    3  disconnected  size_bias    14.10%  -11.20 [-13.30,-9.10]   -54.80 [-57.90,-51.70]
+    3  disconnected  fourier      22.60%   -2.70 [-4.30,-1.10]   -46.30 [-49.50,-43.00]
+    4  square        first        52.50%   +0.00 [+0.00,+0.00]   -16.40 [-19.20,-13.60]
+    4  square        size_bias    42.60%   -9.90 [-12.00,-7.90]   -26.30 [-29.40,-23.30]
+    4  square        fourier      51.90%   -0.60 [-1.50,+0.30]   -17.00 [-19.80,-14.20]
+    4  disconnected  first        39.60%   +0.00 [+0.00,+0.00]   -29.30 [-32.50,-26.10]
+    4  disconnected  size_bias    30.00%   -9.60 [-11.70,-7.50]   -38.90 [-42.10,-35.60]
+    4  disconnected  fourier      37.90%   -1.70 [-2.80,-0.60]   -31.00 [-34.30,-27.80]
+    5  square        first        60.80%   +0.00 [+0.00,+0.00]    -8.10 [-10.50,-5.70]
+    5  square        size_bias    53.50%   -7.30 [-9.40,-5.40]   -15.40 [-18.10,-12.80]
+    5  square        fourier      60.40%   -0.40 [-0.90,+0.10]    -8.50 [-10.90,-6.00]
+    5  disconnected  first        44.50%   +0.00 [+0.00,+0.00]   -24.40 [-27.50,-21.40]
+    5  disconnected  size_bias    34.50%  -10.00 [-12.20,-7.90]   -34.40 [-37.80,-31.30]
+    5  disconnected  fourier      44.00%   -0.50 [-1.40,+0.40]   -24.90 [-28.00,-22.00]
+    6  square        first        60.60%   +0.00 [+0.00,+0.00]    -8.30 [-10.50,-6.10]
+    6  square        size_bias    55.30%   -5.30 [-7.20,-3.50]   -13.60 [-16.20,-11.10]
+    6  square        fourier      60.40%   -0.20 [-0.60,+0.20]    -8.50 [-10.70,-6.20]
+    6  disconnected  first        49.20%   +0.00 [+0.00,+0.00]   -19.70 [-22.60,-17.00]
+    6  disconnected  size_bias    41.40%   -7.80 [-10.00,-5.70]   -27.50 [-30.60,-24.50]
+    6  disconnected  fourier      49.40%   +0.20 [-0.30,+0.80]   -19.50 [-22.40,-16.70]
+    7  square        first        63.10%   +0.00 [+0.00,+0.00]    -5.80 [-7.90,-3.70]
+    7  square        size_bias    60.90%   -2.20 [-3.70,-0.80]    -8.00 [-10.40,-5.80]
+    7  square        fourier      63.30%   +0.20 [+0.00,+0.50]    -5.60 [-7.60,-3.50]
+    7  disconnected  first        56.00%   +0.00 [+0.00,+0.00]   -12.90 [-15.50,-10.50]
+    7  disconnected  size_bias    51.60%   -4.40 [-6.20,-2.60]   -17.30 [-20.20,-14.50]
+    7  disconnected  fourier      56.50%   +0.50 [-0.10,+1.20]   -12.40 [-14.90,-9.90]
+    8  square        first        64.90%   +0.00 [+0.00,+0.00]    -4.00 [-5.80,-2.20]
+    8  square        size_bias    63.90%   -1.00 [-2.40,+0.30]    -5.00 [-7.10,-3.00]
+    8  square        fourier      65.00%   +0.10 [-0.20,+0.40]    -3.90 [-5.80,-2.10]
+    8  disconnected  first        59.80%   +0.00 [+0.00,+0.00]    -9.10 [-11.40,-6.80]
+    8  disconnected  size_bias    59.00%   -0.80 [-2.30,+0.70]    -9.90 [-12.30,-7.60]
+    8  disconnected  fourier      59.80%   +0.00 [-0.40,+0.40]    -9.10 [-11.50,-6.80]
+    9  square        first        65.80%   +0.00 [+0.00,+0.00]    -3.10 [-5.10,-1.20]
+    9  square        size_bias    63.90%   -1.90 [-3.20,-0.70]    -5.00 [-7.10,-3.10]
+    9  square        fourier      65.90%   +0.10 [+0.00,+0.30]    -3.00 [-5.00,-1.10]
+    9  disconnected  first        62.20%   +0.00 [+0.00,+0.00]    -6.70 [-9.00,-4.40]
+    9  disconnected  size_bias    62.00%   -0.20 [-1.60,+1.20]    -6.90 [-9.20,-4.60]
+    9  disconnected  fourier      62.30%   +0.10 [+0.00,+0.30]    -6.60 [-8.90,-4.40]
+   10  square        first        65.90%   +0.00 [+0.00,+0.00]    -3.00 [-4.70,-1.50]
+   10  square        size_bias    64.80%   -1.10 [-2.40,+0.30]    -4.10 [-5.70,-2.50]
+   10  square        fourier      65.90%   +0.00 [+0.00,+0.00]    -3.00 [-4.70,-1.50]
+   10  disconnected  first        64.60%   +0.00 [+0.00,+0.00]    -4.30 [-6.10,-2.60]
+   10  disconnected  size_bias    63.70%   -0.90 [-2.30,+0.60]    -5.20 [-7.20,-3.20]
+   10  disconnected  fourier      64.60%   +0.00 [+0.00,+0.00]    -4.30 [-6.10,-2.60]
+   11  square        first        68.50%   +0.00 [+0.00,+0.00]    -0.40 [-1.50,+0.80]
+   11  square        size_bias    67.90%   -0.60 [-1.60,+0.30]    -1.00 [-2.10,+0.20]
+   11  square        fourier      68.50%   +0.00 [+0.00,+0.00]    -0.40 [-1.50,+0.80]
+   11  disconnected  first        68.30%   +0.00 [+0.00,+0.00]    -0.60 [-2.00,+0.80]
+   11  disconnected  size_bias    68.30%   +0.00 [-1.00,+1.00]    -0.60 [-1.80,+0.60]
+   11  disconnected  fourier      68.30%   +0.00 [+0.00,+0.00]    -0.60 [-2.00,+0.80]
+
+Saved: <REPO_ROOT>/results/merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+NOTE: gamma=1 was calibrated from separate attention-development images; no test images used.
+Merged size-bias control: PASS
+[log_run] sweep: ok (exit 0, 133.8 s)
+job=56902 finished=2026-12-01T00:41:56Z
+--- step status
+preflight rc=0
+provenance rc=0
+test_cost_model rc=0
+test_frozen rc=0
+test_region_moments rc=0
+restore rc=0
+bench_smoke rc=0
+bench rc=0
+bench_freqs_cpu rc=0
+sweep rc=0
+--- key lines
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 6}
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 112}
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Benchmark completed: {'ok': 18}
+Preflight: PASS
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Reference top-1: 65.50% | wall latency 1.143 ms/image
+Merged-model evaluation: PASS
+restore: wrote results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv (801 lines; manifest byte-identical to HEAD)
+Original merged-model baseline equivalence: PASS
+Reference top-1: 68.90%
+Merged size-bias control: PASS
+Cost model tests: PASS
+Frozen protocol test: PASS
+Mean and variance correctness: PASS
+Moment additivity: PASS
+Region moments: PASS
+--- files to commit (also in GIT_ADD_COMMAND.txt)
+results/jobs/job56902
+results/runs.jsonl
+results/provenance/job56902
+results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv
+results/merged_bias_control_imagenetv2_offset4200_n1000_layers0-1-2-3-4-5-6-7-8-9-10-11_shapessquare-disconnected_seed42.csv
+--- unexpected changes to tracked files (must be empty)

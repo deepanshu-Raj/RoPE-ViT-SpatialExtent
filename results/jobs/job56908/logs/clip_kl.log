@@ -1,0 +1,19 @@
+# step=clip_kl started=2026-12-01T01:45:18Z command=python scripts/followup_clipped_kl.py --offset 7000 --num-images 200 --batch-size 4
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+processed 40/200
+processed 80/200
+processed 120/200
+processed 160/200
+processed 200/200
+Mean KL by shape: a0 a025 a1 clip g1
+square         0.17206 0.16337 0.20504 0.16692 0.13935
+horizontal     0.22172 0.18231 0.24640 0.18957 0.17043
+vertical       0.25133 0.19508 0.24328 0.19536 0.18674
+disconnected   0.41904 0.24439 0.58857 0.24620 0.32343
+Saved: results/followup_clipped_kl_imagenetv2_offset7000_n200_seed42.csv
+Follow-up clipped KL: PASS

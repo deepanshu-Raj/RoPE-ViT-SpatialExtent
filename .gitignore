@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+
+# Data and caches
+data/
+datasets/
+cache/
+.cache/
+huggingface/
+
+# Model checkpoints and large tensors
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+
+# Temporary experiment artifacts
+results/raw/
+results/tmp/
+slurm-*.out
+slurm-*.err
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build artifacts (paper/, poster/, slides/ build into build/, already ignored)
+*.synctex.gz
+
+# Private working notes (defense prep lives outside the repo)
+private/
+
+.venv-gpu/

@@ -1,0 +1,38 @@
+# step=restore started=2026-12-01T00:15:07Z command=/bin/bash slurm/restore_l6_l9.sh results/jobs/job56902/restore
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Singleton identity: layer=0, alpha=0, max logit error=0 PASS
+Singleton identity: layer=0, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0, max logit error=0 PASS
+Singleton identity: layer=6, alpha=0.25, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0, max logit error=0 PASS
+Singleton identity: layer=11, alpha=0.25, max logit error=0 PASS
+Processed 20/200
+Processed 40/200
+Processed 60/200
+Processed 80/200
+Processed 100/200
+Processed 120/200
+Processed 140/200
+Processed 160/200
+Processed 180/200
+Processed 200/200
+
+Reference top-1: 65.50% | wall latency 1.143 ms/image
+Layer  Shape         Alpha   Top-1     vs ref (pp) [95% CI]   vs alpha=0 (pp) [95% CI]   ms/img
+    6  square         0.00    58.00%   -7.50 [-13.00,-2.00]        +0.00 [+0.00,+0.00]     0.991
+    6  square         0.25    58.00%   -7.50 [-13.00,-2.00]        +0.00 [+0.00,+0.00]     2.803
+    9  square         0.00    60.00%   -5.50 [-10.00,-1.50]        +0.00 [+0.00,+0.00]     1.003
+    9  square         0.25    60.00%   -5.50 [-10.00,-1.50]        +0.00 [+0.00,+0.00]     1.890
+Layer 6: tokens 197->89; transformer-block nominal MAC reduction 28.4% (excludes moment-correction cost, patch embedding, and other overhead)
+Layer 9: tokens 197->89; transformer-block nominal MAC reduction 14.2% (excludes moment-correction cost, patch embedding, and other overhead)
+
+Saved: <REPO_ROOT>/results/merged_inference_imagenetv2_offset2800_n200_seed42.csv
+Manifest: <REPO_ROOT>/results/merged_inference_imagenetv2_offset2800_n200_seed42_manifest.csv
+NOTE: timings include Python/kernel overhead and are NOT optimized deployment benchmarks.
+Merged-model evaluation: PASS
+restore: wrote results/merged_inference_imagenetv2_offset2800_n200_layers6-9_seed42.csv (801 lines; manifest byte-identical to HEAD)

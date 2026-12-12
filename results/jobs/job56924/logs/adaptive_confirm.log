@@ -1,0 +1,50 @@
+# step=adaptive_confirm started=2026-12-01T06:18:27Z command=python scripts/followup3_eval.py --experiment adaptive --offset 7200 --num-images 800
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+<REPO_ROOT>/.venv/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+Follow-up gates (re-implementation == original; singleton identity): PASS
+Follow-up-3 gates (prefix/suffix split == merged_forward; adaptive partition valid): PASS
+processed 100/800 (24 s)
+processed 200/800 (48 s)
+processed 300/800 (72 s)
+processed 400/800 (95 s)
+processed 500/800 (119 s)
+processed 600/800 (143 s)
+processed 700/800 (167 s)
+processed 800/800 (191 s)
+Model small; reference top-1: 68.50% (n=800)
+L 3 adaptive27     first      top-1  67.62%
+L 3 adaptive54     first      top-1  65.62%
+L 3 adaptive81     first      top-1  59.75%
+L 3 fixed18        first      top-1  63.38%
+L 3 fixed27        first      top-1  55.62%
+L 3 fixed36        first      top-1  43.62%
+L 3 fixed9         first      top-1  67.88%
+L 3 random27       first      top-1  64.88%
+L 3 random54       first      top-1  57.75%
+L 3 random81       first      top-1  38.50%
+L 6 adaptive27     first      top-1  67.38%
+L 6 adaptive54     first      top-1  67.75%
+L 6 adaptive81     first      top-1  66.25%
+L 6 fixed18        first      top-1  67.38%
+L 6 fixed27        first      top-1  65.38%
+L 6 fixed36        first      top-1  61.12%
+L 6 fixed9         first      top-1  67.88%
+L 6 random27       first      top-1  67.00%
+L 6 random54       first      top-1  65.38%
+L 6 random81       first      top-1  58.63%
+L 9 adaptive27     first      top-1  68.62%
+L 9 adaptive54     first      top-1  68.88%
+L 9 adaptive81     first      top-1  67.88%
+L 9 fixed18        first      top-1  68.12%
+L 9 fixed27        first      top-1  67.88%
+L 9 fixed36        first      top-1  65.38%
+L 9 fixed9         first      top-1  67.88%
+L 9 random27       first      top-1  67.12%
+L 9 random54       first      top-1  67.38%
+L 9 random81       first      top-1  65.12%
+Saved: results/followup3_adaptive_small_imagenetv2_offset7200_n800_seed42.csv
+Follow-up-3 evaluation: PASS
